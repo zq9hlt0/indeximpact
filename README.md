@@ -79,6 +79,6 @@ This is two tested environments, not proof of every version between them. Random
 
 This is not a claim that xarray is broken or lacks a guard. Its native align/exact options already prevent mismatches. Climate-indices documents dropped-timestep warnings; canVOD has domain-specific audit; mxalign is a meteorological alignment and verification engine. Prefer an existing workflow when it fits. Historical user reports motivate explaining coordinate loss but do not establish demand for this package. See `docs/feasibility.md` for source links and limits. No outside user, dataset or adoption is implied.
 
-## Development disclosure
+## Testing and affiliation
 
-This project was developed with AI assistance and tested against native xarray behavior. No affiliation with or endorsement by xarray or the linked projects is implied.
+This project is tested against native xarray behavior. No affiliation with or endorsement by xarray or the linked projects is implied.
